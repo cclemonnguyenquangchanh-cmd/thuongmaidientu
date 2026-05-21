@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+
+        <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+</head>
+
+<body>
+<style>
+  /* Import font Be Vietnam Pro từ Google Fonts với nhiều kiểu chữ (italic, độ đậm từ 100 → 900) */
+  @import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;...&display=swap');
+
+  /* Áp dụng cho toàn bộ phần tử:
+     box-sizing: border-box giúp width/height bao gồm padding và border */
+  * {
+    box-sizing: border-box;
+  }
+
+  /* Khối form bao ngoài */
+  form {
+    font-family: "Be Vietnam Pro", sans-serif; /* Font chữ */
+    border: 1px solid #C62828;                 /* Viền mỏng màu xám nhạt */
+    width: 550px;                              /* Độ rộng cố định */
+    border-radius: 10px;                       /* Bo góc khối */
+    padding: 40px;                             /* Khoảng đệm bên trong */
+    margin-bottom: 30px;                       /* Khoảng cách dưới giữa các form */
+  }
+
+  /* Tiêu đề form */
+  .title {
+    font-size: 36px;       /* Cỡ chữ lớn */
+    font-weight: 700;      /* Đậm */
+    color: #192335;        /* Màu chữ xanh đậm */
+    margin-top: 0;         /* Không có khoảng cách trên */
+    margin-bottom: 20px;   /* Khoảng cách dưới */
+  }
+
+  /* Input trong form */
+  .form input {
+    width: 100%;           /* Chiếm toàn bộ chiều ngang form */
+    height: 60px;          /* Chiều cao cố định */
+    border: 0;             /* Không viền */
+    background-color: #F5F5F5; /* Nền xám nhạt */
+    margin-bottom: 30px;   /* Khoảng cách dưới giữa các input */
+    padding: 10px 20px;    /* Đệm bên trong */
+    border-radius: 8px;    /* Bo góc input */
+    outline: none;         /* Bỏ viền xanh khi focus */
+    font-size: 16px;       /* Cỡ chữ vừa */
+  }
+
+  /* Riêng input checkbox: không cần width/height lớn */
+  .form input[type="checkbox"] {
+    width: auto;
+    height: auto;
+  }
+
+  /* Nút bấm trong form */
+  .form button {
+    width: 100%;           /* Chiếm toàn bộ chiều ngang */
+    height: 60px;          /* Chiều cao cố định */
+    font-size: 16px;       /* Cỡ chữ vừa */
+    font-weight: 600;      /* Đậm vừa */
+    color: #ffffff;        /* Chữ trắng */
+    background-color: #525fe1; /* Nền xanh lam */
+    border: 0;             /* Không viền */
+    border-radius: 8px;    /* Bo góc nút */
+  }
+
+  /* Hiệu ứng hover cho nút: đổi màu nền */
+  .form button:hover {
+    background-color: #231F40; /* Nền xanh đậm hơn khi hover */
+  }
+</style>
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>LIÊN HỆ & ĐÓNG GÓP</h1>
+    <p>Kết nối để lan tỏa những giá trị Tết quê</p>
+</header>
+
+
+<div class="form">
+  <h2 class="title">Register</h2>
+
+  <form action="https://www.w3schools.com/action_page.php" target="_blank">
+    <input type="text" name="full_name" placeholder="Full Name">   <!-- Ô nhập tên đầy đủ -->
+    <input type="email" name="email" placeholder="Email">          <!-- Ô nhập email -->
+    <input type="password" name="password" placeholder="Password"> <!-- Ô nhập mật khẩu -->
+    <input type="checkbox" name="agree" id="agree">                <!-- Checkbox đồng ý điều khoản -->
+    <label for="agree">I read &amp; agree the terms &amp; conditions.</label>
+    <button type="submit">Register</button>                        <!-- Nút submit -->
+  </form>
+</div>
+<!-- MAP -->
+        <div class="contact-map">
+            
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info">
+        <p><strong>Website thực hiện bởi:</strong> Nguyễn Quang Chánh</p>
+        <p><b>MSSV</b>: DH52300185</p>
+        <p>Sinh viên ngành Công nghệ thông tin</p>
+        <p><b>Dự án</b>: Storytelling Tết Tây Ninh</p>
+        <p><b>Email</b>: dh52300185@student.stu.edu.vn</p>
+    </div>
+    <!-- MAP -->
+        <div class="contact-map">
+            <h3>Vị trí Tây Ninh</h3>
+            <iframe 
+                src="https://www.google.com/maps?q=Tay+Ninh+Vietnam&output=embed"
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Nhập môn lập trình Web và Ứng dụng - Đại học Công nghệ Sài Gòn - 2026</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hinhanh.css">
+</head>
+<body class="home">
+<style>
+ 
+
+.section{
+    padding:50px;
+    text-align:center;
+}
+
+.section img{
+    width:700px;
+    border-radius:15px;
+    margin:15px;
+}
+
+.button{
+    background:#C62828;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.button:hover{
+    background:#2E7D32;
+}
+
+.gallery img{
+    width:220px;
+    margin:10px;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    background:#C62828;
+    color:white;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2E7D32;
+}
+
+</style>
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>Hình ảnh ngày Tết Tây Ninh</h1>
+
+</header>
+
+    <div class="section">
+      <!-- Tiêu đề phần danh mục -->
+         <h2>Khoảnh khắc Tết </h2>
+         <p>Những hình ảnh sống động về Tết Trảng Bàng</p>
+    
+         <!-- Danh mục hình ảnh -->
+         <div class="gallery">
+
+      <!-- Một mục danh mục -->
+      <a class="box" href="#">
+        <img src="24.jpg" alt="Web Design" />
+        <!-- Ảnh minh họa -->
+        <h3><b>Tất niên ở trên ngoại</b></h3>
+   
+      </a>
+
+      <!-- Mục danh mục thứ hai -->
+      <a class="box" href="#">
+        <img src="25.jpg" alt="Graphic Design" />
+        <h3><b>Uống nước vs ae đón giao thừa</b></h3>
+
+      </a>
+
+      <!-- Mục danh mục thứ ba -->
+      <a class="box" href="#">
+        <img src="26.jpg" alt="Software" />
+        <h3><b>Đi chợ bông</b></h3>
+
+      </a>
+
+      <!-- Mục danh mục thứ tư -->
+      <a class="box" href="#">
+       <video width="720" height="405" controls loop autoplay muted>
+        <source src="1.mp4" type="video/mp4">
+    </video>
+        <h3><b>Đi về quê ăn tết</b></h3>
+
+      </a>
+    </div>
+        <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="amthuc.css">
+</head>
+<body class="home">
+
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>Văn hóa ngày Tết quê hương</h1>
+    <p>Tây Ninh</p>
+</header>
+<main>
+        <div class="content">
+            <div class="section">
+                <h2>Trò chơi dân gian: Kết nối cộng đồng và tiếng cười</h2>
+                <p>Quýnh Bài </p>
+                <img src="22.jpg" alt="Mâm bánh kẹo Tết">
+            </div>
+
+            <div class="section">
+                <h2>Chợ Tết Trảng Bàng</h2>
+                <p>Chợ quê những ngày cuối năm là một bức tranh sống động với đủ loại nông sản địa phương, từ những gánh rau rừng tươi rói đến những chồng bánh tráng phơi sương trắng muốt. Tiếng mời chào, tiếng mặc cả hòa cùng mùi thơm của các loại bánh mứt tạo nên một không gian đặc trưng không thể lẫn lộn.</p>
+                <img src="13.jpg" alt="Thịt kho trứng">
+            </div>
+
+            <div class="section">
+                <h2>Đặc sản văn hóa gần tết: " Đá gà"</h2>
+                <img src="23.jpg" alt="Canh khổ qua">
+            </div>
+
+    
+    </main>
+
+<footer>
+<p>Họ tên: Nguyễn Quang Chánh</p>
+<p>Email: dh52300185@student.stu.edu.vn</p>
+<p></p>Lớp:D23_TH08</p>
+<p>Mã sinh viên: DH52300185</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+</body>
+</html>

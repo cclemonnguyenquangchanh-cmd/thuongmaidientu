@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gioithieu.css">
+</head>
+<body class="home">
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>Giới thiệu về quê hương</h1>
+</header>
+
+  <div class="section">
+
+
+<a class="box box-yellow" href="#">
+    <img class="image-main" src="1.jpg" alt="">
+    <h3>Vị trí địa lý</h3>
+    <p><b>"Nóc nhà Nam Bộ"</b></p>
+    <!-- Danh sách nội dung: mỗi li có một icon và một nhãn -->
+    <ul class="rbt-list-style-3">
+      <li><i class="fa-regular fa-heart"></i><b> Núi Bà Đen tọa lạc tại phía Đông Bắc thành phố Tây Ninh, là biểu tượng tâm linh kiêu hãnh của vùng đất biên thùy. Với độ cao 986m, ngọn núi không chỉ là "Nóc nhà Nam Bộ" mà còn là vọng gác quan trọng án ngữ biên giới Tây Nam của Tổ quốc. Từ đỉnh núi cao, ta có thể phóng tầm mắt bao quát toàn cảnh đồng bằng trù phú, hồ Dầu Tiếng mênh mông và ranh giới giáp nước bạn Campuchia. 
+        Sự hùng vĩ của núi giữa vùng đất bằng phẳng tạo nên thế đứng vững chãi, che chở xóm làng qua bao đời.</b></li>
+    </ul>
+  </a>
+
+  <!-- Hộp danh mục 2: nền hồng nhạt -->
+  <a class="box box-pink" href="#">
+    <img class="image-main" src="10.jpg" alt="">
+     <h3>Đặc điểm con người</h3>
+    <p><b>"Làng quê dưới chân núi"</b></p>
+    <ul class="rbt-list-style-3">
+      <li><i class="fa-solid fa-battery-three-quarters"></i><b> Cư dân sống quanh chân núi Bà Đen mang đậm bản sắc của vùng bán sơn địa: cần cù, chất phác và có lòng tin tín ngưỡng sâu sắc. 
+        Sự bao dung của Linh Sơn Thánh Mẫu như thấm đẫm vào tính cách hiền hòa, hào sảng và hiếu khách của người dân xứ Núi. 
+        Làng quê những ngày giáp Tết đẹp tựa bức tranh thủy mặc với những vườn mãng cầu bạt ngàn thay lá và các cung đường rực rỡ sắc hoa. 
+        Không khí se lạnh hòa cùng nắng vàng tạo nên một không gian Tết vừa thanh bình, vừa tràn đầy sức sống mãnh liệt.</b></li>
+    
+    </ul>
+
+  </a>
+
+  <!-- Hộp danh mục 3: nền cam nhạt -->
+  <a class="box box-orange" href="#">
+    <img class="image-main" src="4.jpg" alt="">
+    <h3>Tết Núi Bà Đen</h3>
+    <p><b>"Làng quê dưới chân núi"</b></p>
+    <ul class="rbt-list-style-3">
+      <li><i class="fa-regular fa-heart"></i><b> Khác với nhiều nơi, Tết ở Tây Ninh là "Tết đi Hội" với những nét văn hóa vô cùng đặc trưng. Ngay từ mùng 1, cả ngọn núi bừng sáng bởi hàng vạn ánh đèn và dòng người hành hương về lễ Phật, tạo nên không khí tâm linh huyền ảo. Người dân địa phương còn có truyền thống dựng sạp nước miễn phí, thể hiện tinh thần sẻ chia và lòng nhân ái sâu sắc. Đặc biệt, hiện tượng vân mây kỳ ảo trên đỉnh núi vào sáng sớm đầu năm được coi là điềm lành, hứa hẹn một năm mới khởi sắc, bình an và đầy may mắn cho tất cả mọi người.</b></li>
+    </ul>
+  </a>
+
+</section>
+
+<footer>
+<p>Họ tên: Nguyễn Quang Chánh</p>
+<p>Email: dh52300185@student.stu.edu.vn</p>
+<p></p>Lớp:D23_TH08</p>
+<p>Mã sinh viên: DH52300185</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+</body>
+</html>

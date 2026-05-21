@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ký Ức Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .kyuc-wrapper{
+            padding:80px 40px;
+            background:#FFF3E0;
+            text-align:center;
+        }
+
+        .kyuc-heading{
+            font-size:32px;
+            color:#C62828;
+            margin-bottom:50px;
+        }
+
+        .kyuc-container{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap:30px;
+            max-width:1200px;
+            margin:auto;
+        }
+
+        .kyuc-card{
+            position:relative;
+            height:350px;
+            border-radius:15px;
+            overflow:hidden;
+            background-size:cover;
+            background-position:center;
+            cursor:pointer;
+            transition:transform 0.4s ease;
+        }
+
+        .kyuc-card:hover{
+            transform:scale(1.05);
+        }
+
+        .overlay{
+            position:absolute;
+            bottom:0;
+            left:0;
+            right:0;
+            background:linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color:white;
+            padding:20px;
+            text-align:left;
+        }
+
+        .kyuc-date{
+            font-size:14px;
+            color:#FBC02D;
+        }
+
+        .overlay h3{
+            margin:10px 0 5px;
+        }
+
+        .overlay p{
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>KÝ ỨC TẾT QUÊ</h1>
+    <p>Những khoảnh khắc không thể quên nơi miền nắng Tây Ninh</p>
+</header>
+
+<section class="kyuc-wrapper">
+    <h2 class="kyuc-heading">Nhật Ký Tết</h2>
+
+    <div class="kyuc-container">
+
+        <div class="kyuc-card" style="background-image: url('28.jpg');">
+            <div class="overlay">
+                <span class="kyuc-date">8/2</span>
+                <h3>Về quê</h3>
+                <p>Chuyến xe cuối năm đưa mình về lại mái nhà thân quen...</p>
+            </div>
+        </div>
+
+        <div class="kyuc-card" style="background-image: url('30.jpg');">
+            <div class="overlay">
+                <span class="kyuc-date">23 Tháng Chạp</span>
+                <h3>Ông Táo</h3>
+                <p>Khói hương nghi ngút tiễn ông Táo về trời...</p>
+            </div>
+        </div>
+
+        <div class="kyuc-card" style="background-image: url('4.jpg');">
+            <div class="overlay">
+                <span class="kyuc-date">29 Tết</span>
+                <h3>Giao thừa</h3>
+                <p>Khoảnh khắc 0h thiêng liêng bên gia đình...</p>
+            </div>
+        </div>
+
+        <div class="kyuc-card" style="background-image: url('31.jpg');">
+            <div class="overlay">
+                <span class="kyuc-date">Rằm Tháng Giêng</span>
+                <h3>Khép lại</h3>
+                <p>Tết khép lại nhưng dư âm còn mãi trong tim...</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Họ tên: Nguyễn Quang Chánh</p>
+    <p>Email: dh52300185@student.stu.edu.vn</p>
+    <p>Lớp: D23_TH08</p>
+    <p>Mã sinh viên: DH52300185</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+</body>
+</html>

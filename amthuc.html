@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="amthuc.css">
+</head>
+<body class="home">
+
+
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>Ẩm thực ngày Tết quê hương</h1>
+    <p>Tây Ninh</p>
+</header>
+<main>
+        <div class="content">
+            <div class="section">
+                <h2>Mâm bánh kẹo ngày Tết</h2>
+                <p>Mâm bánh kẹo ngày Tết là hình ảnh quen thuộc trong mỗi gia đình Việt.
+                    Những đĩa mứt dừa, mứt gừng, hạt dưa, kẹo ngọt được bày biện đẹp mắt trên bàn tiếp khách, 
+                    tạo nên không khí ấm cúng và vui tươi. Vị ngọt của bánh kẹo tượng trưng cho mong ước một năm mới 
+                    nhiều niềm vui, hạnh phúc và thuận hòa. Khi khách đến chúc Tết, gia chủ mời trà và bánh kẹo như 
+                    một cách thể hiện sự hiếu khách, chân thành và trân trọng tình thân, tình bạn trong những ngày đầu xuân.</p>
+                <img src="3.jpg" alt="Mâm bánh kẹo Tết">
+            </div>
+
+            <div class="section">
+                <h2>Thịt kho trứng</h2>
+                <p>Thịt kho trứng là món ăn truyền thống không thể thiếu trong mâm cơm ngày Tết của nhiều gia đình. 
+                    Những miếng thịt mềm thấm gia vị, trứng vàng óng được kho trong nước dừa tạo nên hương vị đậm đà, hấp dẫn. 
+                    Món ăn này tượng trưng cho sự sum vầy và tình cảm gia đình bền chặt. Hình ảnh quả trứng tròn mang ý nghĩa viên mãn, 
+                    đủ đầy, còn nồi thịt kho lớn thể hiện sự sung túc, ấm no trong năm mới.</p>
+                <img src="19.jpg" alt="Thịt kho trứng">
+            </div>
+
+            <div class="section">
+                <h2>Canh khổ qua</h2>
+                <p>Canh khổ qua nhồi thịt là món ăn mang ý nghĩa sâu sắc trong ngày Tết. Tên gọi “khổ qua” hàm ý những khó khăn, 
+                    vất vả của năm cũ sẽ qua đi, nhường chỗ cho một năm mới an lành và may mắn. Vị đắng nhẹ của khổ qua hòa quyện 
+                    với phần nhân thịt đậm đà tạo nên hương vị đặc trưng. Món canh không chỉ giúp bữa cơm thêm thanh mát mà còn gửi 
+                    gắm niềm tin, hy vọng về tương lai tươi sáng hơn.</p>
+                <img src="20.jpg" alt="Canh khổ qua">
+            </div>
+
+            <div class="section">
+                <h2>Mâm ngũ quả</h2>
+                <p>Mâm ngũ quả là lễ vật dâng lên tổ tiên, tượng trưng cho sự sung túc, đủ đầy. 
+                Mỗi loại quả mang ý nghĩa riêng: cầu tài lộc, sức khỏe, bình an cho cả gia đình.</p>
+                <img src="21.jpg" alt="Mâm ngũ quả">
+            </div>
+        </div>
+    </main>
+
+<footer>
+<p>Họ tên: Nguyễn Quang Chánh</p>
+<p>Email: dh52300185@student.stu.edu.vn</p>
+<p></p>Lớp:D23_TH08</p>
+<p>Mã sinh viên: DH52300185</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tết Tây Ninh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<style>
+ 
+
+.section{
+    padding:50px;
+    text-align:center;
+}
+
+.section img{
+    width:700px;
+    border-radius:15px;
+    margin:15px;
+}
+
+.button{
+    background:#C62828;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.button:hover{
+    background:#2E7D32;
+}
+
+
+
+.gallery img{
+    width:220px;
+    margin:10px;
+}
+
+form{
+    max-width:400px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+button{
+    background:#C62828;
+    color:white;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2E7D32;
+}
+
+</style>
+
+
+
+<nav>
+    <a href="index_1trangchu.html">Trang chủ</a>
+    <a href="gioithieu.html">Quê hương</a>
+    <a href="phongtuc.html">Phong tục</a>
+    <a href="amthuc.html">Ẩm thực</a>
+    <a href="vanhoa.html">Văn hóa</a>
+    <a href="gallery.html">Hình ảnh</a>
+    <a href="kychuyen.html">Ký ức</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<header>
+    <h1>TẾT MIỀN NẮNG – TẾT QUÊ TÂY NINH</h1>
+    <p>Xuân về trên vùng đất thánh Tây Ninh</p>
+</header>
+
+<section class="section">
+    <h2><b>Giới thiệu</b></h2>
+    <p>
+        Quê hương tôi, Tây Ninh, là nơi mà vẻ đẹp của thiên nhiên và tín ngưỡng hòa quyện làm một. 
+        Nhắc đến Tây Ninh, người ta nhớ ngay đến ngọn núi Bà Đen uy nghiêm – "Nóc nhà Nam Bộ" 
+        quanh năm mây phủ, nơi hội tụ linh khí và lòng thành kính của khách thập phương. 
+        Không chỉ vậy, vùng đất này còn tự hào với tòa thánh Cao Đài lộng lẫy, 
+        minh chứng cho sự đa dạng và đặc sắc trong văn hóa tôn giáo địa phương.
+    </p>
+    <img src="2.jpg">
+
+    <h3>Các nội dung nổi bật</h3>
+    <a class="button" href="phongtuc.html">Phong tục ngày Tết</a>
+    <a class="button" href="amthuc.html">Ẩm thực quê hương</a>
+    <a class="button" href="vanhoa.html">Văn hóa – Lễ hội</a>
+
+    <h3>Hình ảnh tiêu biểu</h3>
+    <div class="gallery">
+        <img src="3.jpg">
+        <img src="4.jpg">
+        <img src="5.jpg">
+        <img src="6.jpg">
+    </div>
+
+    <p><i>Người ta nói, trưởng thành là một cuộc chia ly dài hạn với gia đình. Chúng ta mải miết chạy theo những hoài bão, những hóa đơn cần chi trả và những phồn hoa nơi phố thị, để rồi đôi khi quên mất mình cũng từng là một đứa trẻ sợ bóng đêm và thèm hơi ấm của mẹ. Nhưng khi những tờ lịch cuối cùng sắp sửa rơi xuống, khi cái gió chớm lạnh của ngày cuối năm bắt đầu len lỏi qua những ô cửa kính văn phòng, một tiếng gọi vô hình bỗng vang lên từ sâu thẳm: “Về thôi!”</i></p>
+</section>
+
+<footer>
+<p>Họ tên: Nguyễn Quang Chánh</p>
+<p>Email: dh52300185@student.stu.edu.vn</p>
+<p></p>Lớp:D23_TH08</p>
+<p>Mã sinh viên: DH52300185</p>
+</footer>
+    <script>
+
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+        btn.innerText="Tắt nhạc";
+    }else{
+        music.pause();
+        btn.innerText="Bật nhạc";
+    }
+}
+
+/* ===== HOA MAI RƠI ===== */
+function createFlower(){
+    const flower=document.createElement("div");
+    flower.classList.add("flower");
+    flower.innerText="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(Math.random()*3+3)+"s";
+    document.body.appendChild(flower);
+    setTimeout(()=>{flower.remove();},6000);
+}
+
+setInterval(createFlower,500);
+
+</script>
+
+</body>
+</html>
